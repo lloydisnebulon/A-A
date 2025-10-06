@@ -1,0 +1,16 @@
+[
+  {
+    "id": "tiger1",
+    "name": "Tiger I",
+    "nation": "Germany",
+    "year": "1942",
+    "type": "Heavy Tank",
+    "cost": 22,
+    "def": "4",
+    "spd": "2",
+    "ai": "5",
+    "av": "5",
+    "abilities": "Fearsome",
+    "href": "https://aamcardbase.com/unit_AAM.aspx?id=123"
+  }
+]

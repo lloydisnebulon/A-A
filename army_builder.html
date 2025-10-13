@@ -1020,3 +1020,28 @@ function byId(id){ return document.getElementById(id); }
 .ability-actions{display:grid;grid-template-columns:1fr auto;align-items:center;width:100%}
 .ability-actions .actions{justify-self:end;display:flex;gap:8px;align-items:center}
 </style>
+<style>
+/* Slimmer list view items */
+.army-list .unit-card {
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+}
+.army-list .unit-head {
+  margin-bottom: 2px;
+}
+.army-list .row {
+  gap: 6px;
+}
+.army-list .badge {
+  padding: 1px 5px;
+  font-size: 11px;
+}
+.army-list .stats-actions, .army-list .ability-actions {
+    grid-template-columns: 1fr;
+    gap: 4px;
+}
+.army-list .actions {
+    justify-self: start;
+}
+</style>
